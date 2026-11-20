@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # SceneCompass Privacy Policy
 
-**Effective date:** 13 November 2026
+**Effective date:** 21 November 2026
 
 SceneCompass (formerly SceneNest) helps you search for movies and television shows, save them to personal
 watchlists, and view where they are available to stream. This policy explains how
@@ -109,6 +109,12 @@ any other title, or your seasons, progress, reaction, note, or viewing history. 
 titles you did not add to a shared list, which seasons you have watched, your Like/Dislike/Love
 preference, your My Watch Time figure, and your My note remain private to your own account and
 devices; they are never shared with the group.
+
+An Owner may also choose to share streaming services they provide with the group. Members then see
+the name and plan of each shared service, and the last day it is shared when the Owner cancels it
+with a confirmed date. Members' Planner, What to watch, New on My Services and new-availability alerts
+use those services. What the Owner pays, their renewal dates, their other services and their
+subscription history are never shared.
 
 An Owner can remove a member, and a member who is not the Owner can leave. A member who is removed
 or leaves loses access to the group's shared lists, and those lists are removed from their device
