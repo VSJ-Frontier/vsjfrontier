@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # SceneCompass Privacy Policy
 
-**Effective date:** 21 November 2026
+**Effective date:** 4 December 2026
 
 SceneCompass (formerly SceneNest) helps you search for movies and television shows, save them to personal
 watchlists, and view where they are available to stream. This policy explains how
@@ -264,9 +264,10 @@ token for that device so it can reach it, and starts telling you when a title yo
 available to stream on one of the services you selected.
 
 **What the notification contains.** When one saved title arrives, the notification names it and the
-service — for example, "Interstellar is now on Netflix." When several arrive at once, it says only
-how many ("3 saved titles are now streaming."). The notification also carries the identifier of the
-saved title so that tapping it opens the right page. **This text is delivered by Apple and Google,
+service — for example, "Interstellar is now on Netflix." When several arrive at once, it names up to
+two of them and counts the rest — for example, "Arrival, Dune and 3 more are now streaming." When
+one title arrives, the notification also carries its identifier so that tapping it opens the right
+page. **This text is delivered by Apple and Google,
 and your device may display it on the lock screen before the device is unlocked.** If you would
 rather a saved title's name not appear there, you can turn notifications off in the app or restrict
 lock-screen previews in your device's own notification settings.
