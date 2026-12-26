@@ -12,13 +12,22 @@ little personal information as they can, and never sell what they hold.
 
 ### SceneCompass
 
-SceneCompass (formerly SceneNest) is a local-first movie and TV watchlist and planner. Search
-for a title, save it to your own lists, track what you have watched, see where it is available to
-stream in your country, and plan which streaming services are worth keeping each month. It works
-fully offline without an account; signing in is optional and only syncs your own library to your
-own devices.
+**Find out which streaming services to keep this month, and which you could cancel for now.**
 
-*Currently in beta on TestFlight and Google Play.*
+SceneCompass (formerly SceneNest) looks at the movies and series you've saved, the services you
+pay for, and how much time you have to watch. Then it tells you in plain English which services
+to use this month, which you could cancel, and what to watch on each.
+
+- **Save money:** see an estimate of what you'd save, from the prices you enter. SceneCompass
+  never cancels anything for you.
+- **Know where to watch:** see where a title streams in your country, and what each of your
+  services has from your lists.
+- **Keep it private:** no account needed. Your lists live on your device and work offline. Sign in
+  only if you want sync, lists shared with your family, or notifications.
+
+**[Get SceneCompass on the App Store](https://apps.apple.com/au/app/scenecompass-watch-planner/id6793415990)**
+
+*Free for iPhone and iPad in Australia. The Android version is still in testing.*
 
 ## Privacy
 
