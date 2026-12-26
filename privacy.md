@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # SceneCompass Privacy Policy
 
-**Effective date:** 4 December 2026
+**Effective date:** 26 December 2026
 
 SceneCompass (formerly SceneNest) helps you search for movies and television shows, save them to personal
 watchlists, and view where they are available to stream. This policy explains how
@@ -212,6 +212,21 @@ deletes the usage number, and a reinstall starts a new one.
 You can turn this off at any time in **Account → Share anonymous usage counts**. When it is off,
 the app sends nothing more.
 
+### Age check (iPhone and iPad)
+
+Some places require apps to check a person's age range. The app asks your iPhone or iPad whether that applies to you. If
+it does, the app asks Apple for your age range, such as "13 to 15". Apple may ask you whether to share it, or may share it
+automatically where the law says so.
+
+The app uses the range only to tell whether you are under 13, and does so on your device. It never receives your date of
+birth. The range is not saved, and is not sent to SceneCompass or anyone else. The app checks again each time it starts.
+
+If Apple tells the app you are under 13, the app does not let you sign in, and signs you out on that device if you were
+signed in. Your lists stay on the device, and you can still search, make lists and use the Planner. While that answer applies,
+the app sends no anonymous usage counts. If your age range is not shared or not available, the app works as usual.
+
+This check is not used on Android.
+
 ### Verifying that requests come from the genuine app (iPhone and iPad)
 
 To protect the service from automated abuse, SceneCompass uses Apple's **App Attest**. On its
@@ -310,6 +325,8 @@ SceneCompass relies on:
 - **Apple Push Notification service** and **Google Firebase Cloud Messaging**, only if you turn on
   push notifications, to deliver those notifications to your device. See *Push notifications you
   choose to receive* above.
+- **Apple's Declared Age Range service**, only where an age check is required, to tell the app your age range on your
+  iPhone or iPad. See *Age check* above.
 - YouTube and streaming-provider websites or apps when you choose to open an external
   trailer or availability link. Their own privacy policies apply after you leave
   SceneCompass.
@@ -320,8 +337,9 @@ their own privacy and security obligations.
 
 ## Children
 
-SceneCompass is a general-audience watchlist app and is not directed to children under 13.
-SceneCompass does not knowingly create or collect account profiles for children under 13.
+SceneCompass is a general-audience watchlist app and is not directed to children under 13. Accounts are for people aged 13
+and over, and we do not knowingly create or keep account profiles for children under 13. If you believe a child under 13 has
+an account, contact us at the address below and we will delete it.
 
 ## Security and international processing
 
