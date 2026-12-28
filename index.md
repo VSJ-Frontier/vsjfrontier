@@ -25,9 +25,9 @@ to use this month, which you could cancel, and what to watch on each.
 - **Keep it private:** no account needed. Your lists live on your device and work offline. Sign in
   only if you want sync, lists shared with your family, or notifications.
 
-**[Get SceneCompass on the App Store](https://apps.apple.com/au/app/scenecompass-watch-planner/id6793415990)**
+**[Get SceneCompass on the App Store](https://apps.apple.com/app/id6793415990)**
 
-*Free for iPhone and iPad in Australia. The Android version is still in testing.*
+*Free for iPhone and iPad in Australia, Canada and the United States. The Android version is still in testing.*
 
 ## Privacy
 
