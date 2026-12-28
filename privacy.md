@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # SceneCompass Privacy Policy
 
-**Effective date:** 26 December 2026
+**Effective date:** 29 December 2026
 
 SceneCompass (formerly SceneNest) helps you search for movies and television shows, save them to personal
 watchlists, and view where they are available to stream. This policy explains how
@@ -372,6 +372,27 @@ and expire after 30 days. To prove that a full-account-deletion request was hand
 the Entra object ID, the request and completion or cancellation times, and Microsoft's identifier
 for the deletion call for 30 days; we do not retain your email address or name in those records.
 To request access or correction, or ask a privacy question, contact the address below.
+
+## If you live in the United States
+
+You can ask us to:
+
+- confirm whether we hold personal data about you, and give you a copy
+- correct it
+- delete it.
+
+Email the address below, or delete your data in the app under **Account**. We may ask you to write from the email address on your
+SceneCompass account, so we know the request is yours. A parent or guardian can ask for their child. We answer within 45 days, and it is free.
+If we need up to 45 more days, we tell you why.
+
+If we refuse, we tell you the reason. You can appeal by replying with the word "Appeal", and we answer in writing within 60 days. If you
+still disagree, you can complain to your state's attorney general.
+
+We do not sell your personal data, use it for targeted advertising, or use it to make decisions with legal or similar effects on you.
+
+**Do Not Track.** SceneCompass does not track you across other companies' apps and websites, so it does nothing different when it receives
+a Do Not Track signal. We do not allow other companies to collect information in the app about what you do over time across other apps
+and websites.
 
 ## Changes to this policy
 
