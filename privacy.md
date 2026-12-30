@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # SceneCompass Privacy Policy
 
-**Effective date:** 29 December 2026
+**Effective date:** 30 December 2026
 
 SceneCompass (formerly SceneNest) helps you search for movies and television shows, save them to personal
 watchlists, and view where they are available to stream. This policy explains how
@@ -37,7 +37,8 @@ What is sent: your list names, which titles are in which list, each title's basi
 information (name, year, poster, genres, rating, age rating, how long it runs, its season and
 episode counts, and its IMDb and provider identifiers), the priority you give a title within a
 list, each title's
-personal tracking: watch status, **which seasons of a series you have marked watched**, where
+personal tracking: watch status, **whether you want to watch it soon**, **which seasons of a series
+you have marked watched**, where
 applicable when it was most recently marked watched, your Like/Dislike/Love preference, and your
 **My note**. My note is one private note per title, even when the title is in several lists. We
 also sync your complete **My Streaming Services** selection and any selected plan tier, and the
@@ -106,8 +107,8 @@ For a title you added to a shared list, the group can also see when you have fin
 so household subscription advice stops keeping a service for it; you can undo that by changing your
 status. This applies only to titles you added to a shared list. It does not reveal your status on
 any other title, or your seasons, progress, reaction, note, or viewing history. Your watch status on
-titles you did not add to a shared list, which seasons you have watched, your Like/Dislike/Love
-preference, your My Watch Time figure, and your My note remain private to your own account and
+titles you did not add to a shared list, which titles you want to watch soon, which seasons you have
+watched, your Like/Dislike/Love preference, your My Watch Time figure, and your My note remain private to your own account and
 devices; they are never shared with the group.
 
 An Owner may also choose to share streaming services they provide with the group. Members then see
